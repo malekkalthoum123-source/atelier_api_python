@@ -1,5 +1,5 @@
 import requests
-def recgercger_livre(titre):
+def rechercher_livre(titre):
   titre_propre = titre.strip()
   if not titre_propre:
     print(" veuiller saisir un titre.")
