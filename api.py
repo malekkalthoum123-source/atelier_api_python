@@ -7,7 +7,7 @@ def rechercher_livre(titre):
   url = "https://openlibrary.org/search.json"
   params ={"title": titre_propre, "limit":1}
   try:
-    reponse = requests.get(URL, params=params, timeout=10)
+    reponse = requests.get(url, params=params, timeout=10)
     except requests.exceptions.RequestException:
         print("  Pas de connexion au réseau ou serveur injoignable.")
         return None
