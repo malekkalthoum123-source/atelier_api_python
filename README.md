@@ -7,6 +7,6 @@ pip install requests
 ## utilisation
 python produit.py
 ## equipe
-_ MALAK KALTHOUM : donnees.py
-_ MONTAHA SEKRY  :api.py
-_ MARYEM LAIIFI  :produit.py
+_/n MALAK KALTHOUM : donnees.py
+_/n MONTAHA SEKRY  :api.py
+_/n MARYEM LAIIFI  :produit.py
