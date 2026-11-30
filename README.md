@@ -8,5 +8,11 @@ pip install requests
 python produit.py
 ## EQUIPE :
 _ MALAK KALTHOUM : donnees.py
+
+
 _ MONTAHA SEKRY  :api.py
+
+
 _ MARYEM LAIIFI  :produit.py
+
+
