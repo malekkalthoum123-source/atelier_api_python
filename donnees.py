@@ -1,14 +1,13 @@
 import json
-FICHIER = "donnees.json"
+FICHIER = "biblioteque.json"
 def charger():
   try:
     with open(FICHIER,"r",encoding="utf-8") as f:
       return json.load(f)
   except FileNotFoundError:
     return[]
-  except json.JSONDecodeError:
-    return[]
-def sauvegarder(elements):
+ 
+def sauvegarder(livres):
   with open(FICHIER,"w", encoding="utf-8") as f:
-    json.dump(elements,f, ensure_ascii=False, indent=2)
+    json.dump(livres,f, ensure_ascii=False, indent=2)
   
