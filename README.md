@@ -1,12 +1,12 @@
-# atelier modules & API
-application python modulaire qui interroge une API REST et sauvegarder les donnes en JSON.
+# BIBLIOTHRQUE PYTHON :
+application python pour rechercher des livres via une API et les sauvegarder en JSON .
 ## API utilisee
 open library-https://openlibrary.org
-## installation
+## INSTALATION :
 pip install requests
-## utilisation
+## UTILISATION : 
 python produit.py
-## equipe
+## EQUIPE :
 _ MALAK KALTHOUM : donnees.py
 _ MONTAHA SEKRY  :api.py
 _ MARYEM LAIIFI  :produit.py
